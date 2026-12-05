@@ -17,6 +17,7 @@ vignettes/*.pdf
 vignettes/*.R
 .Rproj.user
 *.o
+*.so
 *.dll
 inst/doc
 *.aux
