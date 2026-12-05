@@ -17,13 +17,13 @@ when the age of eligibility of Age Pension is requested. Defaults to current dat
 "}. May be abbreviated to \code{"m"} or \code{"f"} and is case-insensitive.}
 }
 \value{
-A numeric vector, the age of eligiblity for the Age Pension for each \code{when}.
+A numeric vector, the age of eligibility for the Age Pension for each \code{when}.
 }
 \description{
 Age of eligibility for the Age Pension
 }
 \examples{
-age_pension_age()  # Current age of eligiblity
+age_pension_age()  # Current age of eligibility
 age_pension_age("1995-12-31")
 age_pension_age("2013-14")
 }

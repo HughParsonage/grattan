@@ -21,10 +21,10 @@ These objects are imported from other packages. Follow the links
 below to see their documentation.
 
 \describe{
-  \item{grattanInflators}{\code{\link[grattanInflators]{cpi_inflator}}, \code{\link[grattanInflators]{lf_inflator}}, \code{\link[grattanInflators]{wage_inflator}}}
+  \item{grattanInflators}{\code{\link[grattanInflators:cpi_inflator]{cpi_inflator()}}, \code{\link[grattanInflators:lf_inflator]{lf_inflator()}}, \code{\link[grattanInflators:wage_inflator]{wage_inflator()}}}
 
-  \item{hutils}{\code{\link[hutils]{mutate_ntile}}, \code{\link[hutils]{weighted_ntile}}}
+  \item{hutils}{\code{\link[hutils:mutate_ntile]{mutate_ntile()}}, \code{\link[hutils:weighted_ntile]{weighted_ntile()}}}
 
-  \item{hutilscpp}{\code{\link[hutilscpp:pmaxC]{pmax3}}, \code{\link[hutilscpp]{pmaxC}}, \code{\link[hutilscpp:pmaxC]{pmaxV}}, \code{\link[hutilscpp:pmaxC]{pminC}}, \code{\link[hutilscpp:pmaxC]{pminV}}}
+  \item{hutilscpp}{\code{\link[hutilscpp:pmax3]{pmax3()}}, \code{\link[hutilscpp:pmaxC]{pmaxC()}}, \code{\link[hutilscpp:pmaxV]{pmaxV()}}, \code{\link[hutilscpp:pminC]{pminC()}}, \code{\link[hutilscpp:pminV]{pminV()}}}
 }}
 

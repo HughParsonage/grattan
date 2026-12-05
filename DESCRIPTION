@@ -36,7 +36,6 @@ Imports:
     assertthat (>= 0.1),
     magrittr (>= 1.5),
     utils,
-RoxygenNote: 7.3.3
 Suggests:
     curl,
     fst (>= 0.8.4),
@@ -51,3 +50,4 @@ Suggests:
     covr
 LazyData: true
 Encoding: UTF-8
+Config/roxygen2/version: 8.1.0
