@@ -1,30 +1,44 @@
 #' Convenience functions for dealing with financial years
 #' 
-#' @description From grattan v1.7.1.4, these are reexports from the \code{\link[fy]{fy-package}}.
-#' 
+#' @description Financial-year functions from the \code{\link[fy]{fy-package}},
+#' with character output from \code{yr2fy} and \code{date2fy}, and the
+#' legacy function \code{fy.year}.
+#'
 #' @name is.fy
 #' @aliases fy.year yr2fy fy2yr fy2date date2fy
+#' @usage
+#' is.fy(x)
+#'
+#' fy.year(yr_ending)
+#'
+#' yr2fy(...)
+#'
+#' fy2yr(x, validate = TRUE)
+#'
+#' fy2date(x, validate = TRUE)
+#'
+#' date2fy(...)
+#' @param x A character vector suspected to represent financial years.
 #' @param yr_ending An integer representing a year.
-#' @param fy.yr A string suspected to be a financial year.
-#' @param date A string or date for which the financial year is desired. Note that \code{yr2fy} does not check its argument is an integer.
-#' @param assume1901_2100 For \code{yr2fy}, assume that \code{yr_ending} is between 1901 and 2100, 
-#' for performance. By default, set to \code{getOption("grattan.assume1901_2100", TRUE)}.
-#' @details The following forms are permitted: \code{2012-13}, \code{201213}, \code{2012 13}, only.
-#' However, the \code{2012-13} form is preferred and will improve performance. 
-#' 
-#' @return For \code{is.fy}, a logical, whether its argument is a financial year.
-#' The following forms are allowed: \code{2012-13}, \code{201213}, \code{2012 13}, only.
-#' For \code{fy.year}, \code{yr2fy}, and \code{date2fy}, the financial year. 
-#' For the inverses, a numeric corresponding to the year.
-#' 
-#' \code{fy.year} is a deprecated alias for \code{yr2fy}, the latter is slightly more efficient, as well as more declarative.
-#' 
+#' @param ... Arguments passed to \code{\link[fy]{yr2fy}} (including
+#' \code{yr_ending} and optionally \code{assume1901_2100}) or
+#' \code{\link[fy]{date2fy}} (a date or date string), respectively.
+#' @param validate Whether to validate financial-year inputs.
+#' @details See \code{\link[fy]{is_fy}} for permitted financial-year formats.
+#' The \code{2012-13} form is preferred and will improve performance.
+#'
+#' @return For \code{is.fy}, a logical indicating whether its argument is a
+#' financial year. For \code{fy.year}, \code{yr2fy}, and \code{date2fy},
+#' a character vector representing financial years.
+#'
+#' \code{fy.year} is deprecated in favour of \code{yr2fy}.
+#'
 #' \code{fy2yr} converts a financial year to the year ending: \code{fy2yr("2016-17")} returns 2017. \code{yr2fy} is the inverse: \code{yr2fy(fy2yr("2016-17")) == "2016-17"}.
-#' 
-#' \code{fy2date} converts a financial year to the 30 June of the financial year ending.
-#' 
+#'
+#' \code{fy2date} converts a financial year to a Date representing 30 June of the financial year ending.
+#'
 #' \code{date2fy} converts a date to the corresponding financial year.
-#' 
+#'
 #' @importFrom fy validate_fys_permitted
 #' 
 #' @examples

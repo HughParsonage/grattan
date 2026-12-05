@@ -2,7 +2,6 @@
 #' @description Financial functions from Excel. These functions are equivalent to the Excel functions of the same name (in uppercase).
 #' @name npv
 #' @aliases irr fv pv pmt
-#' @references \url{http://cvs.moodle.org/contrib/patches/question_calculated_extended/calculated/packages/financial/financial_class.php?view=co}
 #' @param x Cash flow.
 #' @param start Initial guess to start the iterative process.
 #' @param fv Future value.

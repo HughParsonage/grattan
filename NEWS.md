@@ -1,4 +1,4 @@
-## 2026.3.3
+## 2026.3.4
 
 * Corrected the temporary budget repair levy base and the year of the flood levy,
   and added the legislated 2026-27 and 2027-28 income tax rates.
@@ -28,6 +28,9 @@
   small-business calculations require current or prior turnover.
 * Standalone LITO and LMITO return zero for losses in both integer and double
   income vectors. Medicare validates mixed-year schedules before calculation.
+
+* Removed an obsolete URL from the financial-functions help and corrected
+  the usage and argument documentation for financial-year functions.
 
 ## 2026.3.2
 
